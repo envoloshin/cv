@@ -124,6 +124,15 @@ dl{margin:0}
 .num b{display:block;font-size:30px;line-height:1;font-weight:800;letter-spacing:-.02em;color:var(--blue)}
 .num span{display:block;margin-top:6px;font-size:13px;line-height:1.3;color:var(--muted)}
 
+/* продукты: полный цикл */
+.cycle{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.cycle li{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700}
+.cycle b{background:#e9f2ff;color:var(--blue-deep);border-radius:999px;padding:6px 11px;font-weight:700}
+.cycle li+li::before{content:"→";color:var(--muted);font-weight:600}
+.now p{margin-top:12px;font-size:15px;line-height:1.45}
+.now .case{background:var(--mist);border-radius:12px;padding:12px 14px;font-size:14.5px}
+.now .case b{display:block;margin-bottom:2px}
+
 /* маршрут: «выдача билетов» */
 .chips{display:flex;gap:8px;margin-top:12px}
 .chip{border:0;border-radius:999px;padding:9px 14px;font:inherit;font-size:14px;font-weight:700;
@@ -217,7 +226,7 @@ footer p+p{margin-top:8px}
       <img class="avatar" id="avatar" src="img/me.jpg" alt="Евгений Волошин" width="84" height="84">
       <div>
         <h1>Евгений Волошин</h1>
-        <p class="role">коммерческий директор, 18&nbsp;лет продаёт и&nbsp;до&nbsp;сих пор любит людей</p>
+        <p class="role">коммерческий директор и&nbsp;создатель цифровых продуктов. 18&nbsp;лет продаёт и&nbsp;до&nbsp;сих пор любит людей</p>
       </div>
     </div>
 
@@ -235,8 +244,8 @@ footer p+p{margin-top:8px}
 
   <div class="ticker" aria-hidden="true">
     <div>
-      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•
-      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•
+      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•<span>делаю продукты с нуля</span>•
+      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•<span>делаю продукты с нуля</span>•
     </div>
   </div>
 </header>
@@ -274,6 +283,18 @@ footer p+p{margin-top:8px}
       <div class="num"><b>150%+</b><span>годового плана в&nbsp;UPS и&nbsp;награда европейского руководства, 2015</span></div>
       <div class="num"><b>30+&nbsp;млн&nbsp;₽</b><span>контракт с&nbsp;одним клиентом в&nbsp;Iron Mountain</span></div>
     </div>
+  </section>
+
+  <!-- сейчас: свои продукты -->
+  <section class="card now reveal" id="now">
+    <p class="kicker">Сейчас</p>
+    <h2>Создаю цифровые продукты: от&nbsp;идеи до&nbsp;запуска и&nbsp;продвижения</h2>
+    <ul class="cycle" aria-label="Полный цикл">
+      <li><b>спрос</b></li><li><b>продукт</b></li><li><b>разработка</b></li><li><b>запуск</b></li><li><b>маркетинг</b></li>
+    </ul>
+    <p>Весь цикл веду сам: исследую спрос и&nbsp;конкурентов, проектирую продукт, разрабатываю его с&nbsp;помощью ИИ, поднимаю инфраструктуру и&nbsp;оплату, готовлю продвижение.</p>
+    <p>Иду от&nbsp;пользователя: сначала его задача и&nbsp;боль, потом функции. 18&nbsp;лет продаж научили слышать клиента — теперь превращаю это в&nbsp;продукты, которыми удобно пользоваться.</p>
+    <p class="case"><b>Пример: Telegram-бот семейного бюджета с&nbsp;подпиской</b>Трата вносится одним сообщением: текстом, голосом или фото чека. Бот, мини-приложение, админ-панель и&nbsp;сайт, 8&nbsp;000+ автотестов. Готовлю к&nbsp;запуску.</p>
   </section>
 
   <!-- маршрут -->
@@ -454,7 +475,7 @@ footer p+p{margin-top:8px}
       <li><i>🕸️</i><div><b>Партнёрские сети</b><span>Дилеры, агенты, B2B2C: найти, подключить, обучить, замотивировать.</span></div></li>
       <li><i>🌱</i><div><b>Людей, которые растут</b><span>Подбор, адаптация, наставничество. Курс Manager as Coach — не&nbsp;для галочки.</span></div></li>
       <li><i>🧮</i><div><b>Цифры без магии</b><span>Бюджет, финмодель контракта, рентабельность. Считаю сам.</span></div></li>
-      <li><i>🛠️</i><div><b>Взгляд со&nbsp;стороны продукта</b><span>Сейчас сам делаю цифровые продукты с&nbsp;ИИ и&nbsp;вывожу их на&nbsp;рынок: от&nbsp;идеи до&nbsp;оплаты. Эту страницу тоже собрал сам.</span></div></li>
+      <li><i>🛠️</i><div><b>Продуктовое мышление</b><span>Понимаю продукт с&nbsp;обеих сторон: как его продать и&nbsp;как его сделать. Эту страницу тоже собрал сам.</span></div></li>
       <li><i>😄</i><div><b>Юмор</b><span>Проверено: без него планы выполняются хуже.</span></div></li>
     </ul>
   </section>
