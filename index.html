@@ -133,6 +133,13 @@ dl{margin:0}
 .now .case{background:var(--mist);border-radius:12px;padding:12px 14px;font-size:14.5px}
 .now .case b{display:block;margin-bottom:2px}
 
+/* смена отраслей */
+.fields{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.fields li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.fields b{font-size:15px;line-height:1.25}
+.fields small{display:block;font-size:12.5px;font-weight:500;color:var(--muted)}
+.fields span{font-size:15px;font-weight:800;color:var(--orange-deep);white-space:nowrap;text-align:right}
+
 /* маршрут: «выдача билетов» */
 .chips{display:flex;gap:8px;margin-top:12px}
 .chip{border:0;border-radius:999px;padding:9px 14px;font:inherit;font-size:14px;font-weight:700;
@@ -244,8 +251,8 @@ footer p+p{margin-top:8px}
 
   <div class="ticker" aria-hidden="true">
     <div>
-      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•<span>делаю продукты с нуля</span>•
-      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•<span>делаю продукты с нуля</span>•
+      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•<span>делаю продукты с нуля</span>•<span>8 отраслей — везде результат</span>•
+      <span>18 лет в продажах</span>•<span>план 150%+</span>•<span>переговоры с первыми лицами</span>•<span>кошка в наличии</span>•<span>живу на Пхукете</span>•<span>котовторники чту</span>•<span>команда 50 человек</span>•<span>уже был в трэвеле</span>•<span>делаю продукты с нуля</span>•<span>8 отраслей — везде результат</span>•
     </div>
   </div>
 </header>
@@ -295,6 +302,23 @@ footer p+p{margin-top:8px}
     <p>Весь цикл веду сам: исследую спрос и&nbsp;конкурентов, проектирую продукт, разрабатываю его с&nbsp;помощью ИИ, поднимаю инфраструктуру и&nbsp;оплату, готовлю продвижение.</p>
     <p>Иду от&nbsp;пользователя: сначала его задача и&nbsp;боль, потом функции. 18&nbsp;лет продаж научили слышать клиента — теперь превращаю это в&nbsp;продукты, которыми удобно пользоваться.</p>
     <p class="case"><b>Пример: Telegram-бот семейного бюджета с&nbsp;подпиской</b>Трата вносится одним сообщением: текстом, голосом или фото чека. Бот, мини-приложение, админ-панель и&nbsp;сайт, 8&nbsp;000+ автотестов. Готовлю к&nbsp;запуску.</p>
+  </section>
+
+  <!-- смена отраслей -->
+  <section class="card reveal" id="fields">
+    <p class="kicker">Смена отрасли</p>
+    <h2>Отрасль меняется — результат остаётся</h2>
+    <p class="lead">Восемь разных рынков за 18&nbsp;лет. В&nbsp;новом бизнесе быстро разбираюсь в&nbsp;главном: как он зарабатывает, кто клиент и&nbsp;что мешает расти. Поэтому результат появляется и&nbsp;там, где я вчера был новичком.</p>
+    <ul class="fields">
+      <li><b>Напитки и&nbsp;снеки<small>PepsiCo</small></b><span>+30% продаж</span></li>
+      <li><b>Денежные переводы<small>Western Union</small></b><span>+80% точек</span></li>
+      <li><b>Экспресс-доставка<small>UPS</small></b><span>150%+ плана</span></li>
+      <li><b>Хранение архивов, B2B<small>Iron Mountain</small></b><span>30+ млн ₽</span></li>
+      <li><b>Товары для дома, сети<small>Эй Джи Групп</small></b><span>+80% продаж</span></li>
+      <li><b>Трэвел<small>Випсервис ЮГ</small></b><span>отдел развития</span></li>
+      <li><b>Производство<small>Алютех</small></b><span>CCO, ≈50 чел.</span></li>
+      <li><b>Цифровые продукты<small>своё дело</small></b><span>с нуля</span></li>
+    </ul>
   </section>
 
   <!-- маршрут -->
